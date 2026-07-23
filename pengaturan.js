@@ -8,6 +8,6 @@ const CONFIG_APP = {
     namaVendor: "Antariksa Picture",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    googleApiKey: "AIzaSyAZczbLeVTXl-QKqLDJFWQLCd-lW9jqqxo",
+    googleApiKey: "AIzaSyC3rf1EydBbgINDgRywPxAsZnR9zypurAk",
     whatsappAdmin: "62821000000000" // <-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
 };

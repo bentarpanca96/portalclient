@@ -1,13 +1,8 @@
-// =========================================================================
-// PENGATURAN APLIKASI CLIENT PORTAL
-// Silakan ubah teks di dalam tanda kutip ("...") dengan data studio Anda.
-// =========================================================================
-
+// Dibuat oleh Pengaturan Studio. Upload file ini ke hosting (menggantikan pengaturan.js).
+// Hanya berisi alamat server; pengaturan lain tersimpan di Google Sheet.
 const CONFIG_APP = {
-    // 1. Nama Studio Foto Anda (Akan tampil di header dan portal klien)
-    namaVendor: "Antariksa Picture",
-
-    // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    googleApiKey: "AIzaSyC3rf1EydBbgINDgRywPxAsZnR9zypurAk",
-    whatsappAdmin: "6285716823173" // <-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
+    urlServer: "https://script.google.com/macros/s/AKfycbymxsb4RepqR31OBl4SMtXr-EHan9kiSX_6pBwYjvD_Ph4OqHPvks_XIIw8_26lNCb4/exec",
+    namaVendor: "",
+    googleApiKey: "",
+    whatsappAdmin: ""
 };
